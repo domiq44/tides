@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+
+# Coverage artifacts
+coverage/
+*.gcda
+*.gcno
+*.gcov
+
+# Temporary files
+/tmp/tides_*
+tide_report.html
+*.html

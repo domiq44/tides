@@ -1,0 +1,19 @@
+date,nom_lieu,heure_mh1_reelle,heure_bm1_reelle
+# Données de référence des marées pour le port de Brest.
+# Source : données SHOM (heures de marée haute et basse, décembre 2026).
+# Format : date,nom_lieu,heure_mh1_reelle,heure_bm1_reelle
+# - date : YYYY-MM-DD
+# - nom_lieu : Brest
+# - heure_mh1_reelle : première marée haute réelle (HHMM), vide si inconnue
+# - heure_bm1_reelle : première marée basse réelle (HHMM), vide si inconnue
+
+2026-12-07,Brest,0330,0951
+2026-12-08,Brest,0410,1032
+2026-12-09,Brest,0448,1111
+2026-12-10,Brest,0525,1149
+2026-12-11,Brest,0600,0000
+2026-12-12,Brest,0635,0036
+2026-12-13,Brest,0710,0113
+2026-12-14,Brest,0745,0149
+2026-12-15,Brest,0823,0227
+2026-12-16,Brest,0907,0310

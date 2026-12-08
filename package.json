@@ -1,0 +1,20 @@
+{
+  "name": "tides",
+  "version": "1.0.0",
+  "description": "Tide calculation program - web assets formatting",
+  "private": true,
+  "devDependencies": {
+    "prettier": "^3.2.5"
+  },
+  "scripts": {
+    "format": "prettier --write web/style.css",
+    "format:check": "prettier --check web/style.css"
+  },
+  "prettier": {
+    "tabWidth": 2,
+    "useTabs": false,
+    "singleQuote": true,
+    "trailingComma": "es5",
+    "printWidth": 120
+  }
+}
